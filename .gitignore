@@ -1,0 +1,16 @@
+# Compilados de Maven
+target/
+
+# Bases de datos locales (H2): los servicios las crean solos
+data/
+*.mv.db
+*.trace.db
+
+# Archivos del editor
+.idea/
+.vscode/
+*.iml
+
+# Archivos de Gradle que no son del backend
+.gradle/
+build.gradle.kts
